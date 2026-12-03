@@ -18,8 +18,8 @@
     reaction("HNO₃ + H₂O ⇌ H₃O⁺ + NO₃⁻", "HNO₃", "H₂O", "H₃O⁺", "NO₃⁻"),
     reaction("HF + H₂O ⇌ H₃O⁺ + F⁻", "HF", "H₂O", "H₃O⁺", "F⁻"),
     reaction("CH₃COOH + H₂O ⇌ H₃O⁺ + CH₃COO⁻", "CH₃COOH", "H₂O", "H₃O⁺", "CH₃COO⁻"),
-    reaction("NH₃ + H₂O ⇌ NH₄⁺ + OH⁻", "NH₃", "H₂O", "NH₄⁺", "OH⁻"),
-    reaction("CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻", "CO₃²⁻", "H₂O", "HCO₃⁻", "OH⁻"),
+    reaction("NH₃ + H₂O ⇌ NH₄⁺ + OH⁻", "H₂O", "NH₃", "NH₄⁺", "OH⁻"),
+    reaction("CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻", "H₂O", "CO₃²⁻", "HCO₃⁻", "OH⁻"),
     reaction("HSO₄⁻ + H₂O ⇌ H₃O⁺ + SO₄²⁻", "HSO₄⁻", "H₂O", "H₃O⁺", "SO₄²⁻")
   ];
 
